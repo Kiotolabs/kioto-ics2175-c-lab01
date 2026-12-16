@@ -4,7 +4,7 @@
 
 - **Student Full Name:** Newton Otieno
 - **Registration Number:** ENB211-0117/2025
-- **Programme:** [Enter your programme]
+- **Programme:** Agricultural Engineering and Biosystems
 - **GitHub Username:** newtonotieno25-bot
 - **Assigned Scenario:** Stationery order cost
 - **Variant ID:** V01
@@ -25,26 +25,36 @@ The objectives of this laboratory were:
 ## 3. Software and Hardware Environment
 
 - **Operating System:** Windows 11 with Ubuntu running through Windows Subsystem for Linux (WSL).
-- **IDE/Development Environment:** Ubuntu terminal.
+- **Development Environment:** Ubuntu terminal and Visual Studio Code.
 - **Compiler:** GCC 15.2.0.
 - **Python:** Python 3.14.4, used to retrieve my assigned variant.
-- **Hardware:** [Enter your computer model and RAM if known.]
+- **Hardware:** Windows computer running Ubuntu through WSL.
 
-I used Ubuntu through WSL to access the laboratory repository and compile and execute my C programs.
+I used Ubuntu through WSL to access the laboratory repository, edit my C source files, compile and execute my programs. Visual Studio Code was used to view and work with the source files.
 
 ## 4. Code::Blocks Installation and Configuration
 
 I used Ubuntu through Windows Subsystem for Linux rather than Code::Blocks because I encountered difficulties using Code::Blocks on Windows.
 
-I checked that GCC was available by running:
+I verified that GCC was available by running:
 
-`gcc --version`
+```bash
+gcc --version
+```
 
 The installed compiler was GCC 15.2.0.
 
 I used the Ubuntu terminal to navigate to my laboratory repository, compile the C source files and run the resulting programs.
 
-This allowed me to complete and test the exercises using the GCC compiler.
+The programs were compiled using the following compiler options:
+
+```bash
+-std=c11 -Wall -Wextra -pedantic
+```
+
+These options enabled C11 standard compliance and additional compiler warnings.
+
+This alternative development environment allowed me to complete and test all three exercises successfully.
 
 ## 5. Hello Kioto Implementation
 
@@ -142,7 +152,9 @@ I multiplied the number of items by the cost per item.
 
 Calculation:
 
-`25 × 6 = 150`
+\[
+25 \times 6 = 150
+\]
 
 The program displayed:
 
@@ -156,11 +168,13 @@ This exercise helped me apply variables and arithmetic operators to solve a prac
 
 I compiled and tested the three programs using GCC in the Ubuntu terminal.
 
-I used the following compilation command for each exercise:
+I used the following compilation commands:
 
 ```bash
 gcc -std=c11 -Wall -Wextra -pedantic src/exercise01_hello_kioto.c -o exercise01
+
 gcc -std=c11 -Wall -Wextra -pedantic src/exercise02_variables.c -o exercise02
+
 gcc -std=c11 -Wall -Wextra -pedantic src/exercise03_personalised_calculation.c -o exercise03
 ```
 
@@ -172,7 +186,7 @@ I executed the compiled programs using:
 ./exercise03
 ```
 
-All three programs produced the expected output.
+All three programs compiled and produced their expected output.
 
 During variant lookup, I encountered an issue caused by an extra `PYEOF` line at the end of the Python script. I removed the extra line and reran the script successfully.
 
@@ -186,28 +200,53 @@ I worked with the laboratory repository in the following directory:
 
 My GitHub username is `newtonotieno25-bot`.
 
-My student branch is:
+My student branch was:
 
 `student/ENB211-0117/2025/lab01`
 
-I used Git to work with the repository and followed the laboratory instructions for organising my work.
+I used Git and GitHub Desktop to manage and push my work to my GitHub fork.
 
-**To complete this section:** Add the link to your fork, your meaningful commit history and your pull request after completing and pushing your changes.
+I organised my work into three meaningful commits:
 
-## 11. Screenshots
+1. `Complete Hello Kioto exercise`
+2. `Implement variables and data types`
+3. `Complete personalised calculation and report`
 
-The following evidence should be included:
+My repository is available at:
 
-1. Screenshot showing the output of Exercise 1.
-2. Screenshot showing the output of Exercise 2.
-3. Screenshot showing the output of Exercise 3.
-4. Screenshot showing the successful compilation commands.
-5. Screenshot showing the GitHub repository and student branch.
-6. Screenshot showing the commit history and pull request.
+https://github.com/newtonotieno25-bot/kioto-ics2175-c-lab01
 
-The exercise output screenshot shows the results of the three completed programs.
+I created a pull request targeting the original Kiotolabs repository's `main` branch.
 
-[Insert your combined exercise output screenshot here.]
+**Pull Request:** https://github.com/Kiotolabs/kioto-ics2175-c-lab01/pull/51
+
+The pull request contains my completed laboratory exercises and supporting documentation. It has been opened for review and has not been merged by me.
+
+## 11. Screenshots and Evidence
+
+The following screenshots are included in `report/screenshots/` as evidence of my work.
+
+### A. C Source Code
+
+1. `1. exercise01_hello_kioto.c.png` – Exercise 1 source code.
+2. `2. exercise02_variables.c.png` – Exercise 2 source code.
+3. `3. exercise03_personalised_calculation.c.png` – Exercise 3 source code.
+
+### B. Compilation and Execution
+
+4. `all_exercises_output.webp.png` – Combined output showing all three exercises running successfully.
+5. `gcc_compilation.png` – GCC compilation commands used for the three programs.
+6. `gcc_version.png` – GCC compiler version information.
+7. `ubuntu_environment.png` – Ubuntu environment information.
+
+### C. GitHub Evidence
+
+8. `github_fork_repository.png` – Screenshot of my GitHub fork.
+9. `github_student_branch.png` – Screenshot showing my student branch.
+10. `github_commit_history.png` – Screenshot showing my commit history.
+11. `github_pull_request.png` – Screenshot of Pull Request #51.
+
+These screenshots provide evidence of the source code, compilation, program execution, development environment and GitHub submission workflow.
 
 ## 12. Individual Reflection
 
@@ -219,12 +258,14 @@ One challenge I encountered was using Code::Blocks on Windows. I overcame this b
 
 I also learned how to use a Python script to retrieve my personalised assignment values and how to troubleshoot an issue in the script.
 
+Using Git and GitHub helped me understand how to organise source code, create meaningful commits, push changes and submit my work through a pull request.
+
 In future programming tasks, I will pay more attention to compiler warnings, test my programs carefully and organise my source code and evidence before submitting my work.
 
 ## 13. Conclusion
 
 This laboratory introduced me to the fundamentals of C programming. I successfully completed and tested the three exercises covering basic output, variables and data types, and personalised arithmetic calculations.
 
-I also gained practical experience using GCC in Ubuntu and learned how to troubleshoot a programming-related issue.
+I also gained practical experience using GCC in Ubuntu, troubleshooting a programming-related issue and managing my work using Git and GitHub.
 
 The laboratory improved my understanding of C programming and provided a foundation for more advanced programming exercises.
