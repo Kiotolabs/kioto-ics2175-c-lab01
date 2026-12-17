@@ -2,10 +2,10 @@
  * ICS 2175 - Introduction to Computer Programming
  * Laboratory 01 - Exercise 03: Personalised Calculation
  *
- * Student Name: TODO
- * Registration Number: TODO
- * Variant ID: TODO   (assigned by your lecturer, e.g. V07)
- * Scenario: TODO     (assigned by your lecturer)
+ * Student Name: John Maina Macharia
+ * Registration Number: ENB211-0011/2023
+ * Variant ID: pricing
+ * Scenario: Campus Printing Desk
  *
  * Instructions:
  *   - Record your assigned variant details above.
@@ -19,10 +19,13 @@
 
 int main(void)
 {
-    /* TODO: Declare input variables with your assigned values */
-    /* TODO: Declare a result variable */
-    /* TODO: Perform the required arithmetic operation */
-    /* TODO: Print the result using the required output label */
+    int pages_printed = 140;
+    float cost_per_page = 3.50f;
+    float printing_cost;
+
+    printing_cost = pages_printed * cost_per_page;
+
+    printf("Printing cost: KSh %.2f\n", printing_cost);
 
     return 0;
 }
