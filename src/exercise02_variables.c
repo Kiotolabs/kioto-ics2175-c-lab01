@@ -21,8 +21,8 @@ int main(void)
     char initial = 'K';
     
     printf("Age: %d years\n", age);
-    printf("Average: %.1f\n", average);
-    printf("Distance: %.6f\n", distance);
+    printf("Average: %f\n", average);
+    printf("Distance: %f\n", distance);
     printf("Initial: %c\n", initial);
     return 0;
 }
